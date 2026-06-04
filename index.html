@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<title>Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="default">
+
+<div class="particles"></div>
+
+<div class="container">
+
+    <div class="topbar">
+
+        <h1 id="title">☁️ Weather App</h1>
+
+        <button id="langBtn" onclick="toggleLanguage()">
+            🇬🇪 ქართული
+        </button>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter city..."
+        >
+
+        <button onclick="getWeather()" id="searchBtn">
+            Search
+        </button>
+
+        <button onclick="getLocationWeather()" id="locationBtn">
+            📍 My Location
+        </button>
+
+    </div>
+
+    <div class="weather-card">
+
+        <h2 id="cityName">Search a city</h2>
+
+        <div id="weatherIcon" class="icon">
+            🌤️
+        </div>
+
+        <h1 id="temp">--°C</h1>
+
+        <p id="description">
+            Weather info appears here
+        </p>
+
+        <div class="stats">
+
+            <div class="stat">
+                💧
+                <span id="humidity">--</span>%
+                <p id="humidityText">Humidity</p>
+            </div>
+
+            <div class="stat">
+                🌬️
+                <span id="wind">--</span>
+                <p id="windText">Wind</p>
+            </div>
+
+            <div class="stat">
+                🌡️
+                <span id="feels">--</span>
+                <p id="feelsText">Feels Like</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
